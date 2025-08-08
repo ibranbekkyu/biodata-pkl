@@ -1,0 +1,29 @@
+[
+    {
+        "title": "Teknologi AI Indonesia Raih Penghargaan Internasional",
+        "category": "Teknologi",
+        "time_ago": "1 jam yang lalu",
+        "summary": "Tim peneliti Indonesia berhasil mengembangkan sistem AI yang diakui dunia internasional...",
+        "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=200&fit=crop",
+        "url": "https://news.google.com/search?q=teknologi+AI+Indonesia&hl=id&gl=ID&ceid=ID:id",
+        "color": "linear-gradient(45deg, #ef4444, #dc2626)"
+    },
+    {
+        "title": "Startup Fintech Indonesia Dapatkan Pendanaan Series B",
+        "category": "Bisnis",
+        "time_ago": "3 jam yang lalu",
+        "summary": "Platform fintech lokal berhasil mengamankan investasi besar untuk ekspansi pasar...",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=200&fit=crop",
+        "url": "https://news.google.com/search?q=startup+fintech+Indonesia+pendanaan&hl=id&gl=ID&ceid=ID:id",
+        "color": "linear-gradient(45deg, #10b981, #06b6d4)"
+    },
+    {
+        "title": "E-Learning Platform Indonesia Tembus 1 Juta Pengguna",
+        "category": "Pendidikan",
+        "time_ago": "5 jam yang lalu",
+        "summary": "Platform pembelajaran online Indonesia mencapai milestone penting dalam digitalisasi pendidikan...",
+        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=200&fit=crop",
+        "url": "https://news.google.com/search?q=e-learning+platform+Indonesia&hl=id&gl=ID&ceid=ID:id",
+        "color": "linear-gradient(45deg, #8b5cf6, #ec4899)"
+    }
+]
